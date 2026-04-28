@@ -33,8 +33,6 @@ BarangNode* tambahBarang(BarangNode* head, string nama, int jumlah) {
     return head;
 }
 void tampilkanStokSembako(BarangNode* head) {
-
-
     if (head == nullptr) {
         cout << "kosong." << endl;
         return; 
